@@ -7,14 +7,14 @@ const serviceDetails = [
     id: 1,
     title: "Cinematic Videography",
     desc: "Experience 8K recording with advanced stabilization and AI-driven color grading for professional results.",
-    video: "public/videos/ext2.mp4", // Aapka video path
+    video: "videos/ext2.mp4", // Aapka video path
     features: ["8K RAW", "Pro-Res Support", "AI Motion Tracking"]
   },
   {
     id: 2,
     title: "Extreme Gaming Power",
     desc: "Unleash the beast with our specialized gaming optimization that ensures 120FPS on every flagship title.",
-    video: "public/videos/ext1.mp4", // Aapka video path
+    video: "videos/ext1.mp4", // Aapka video path
     features: ["Liquid Cooling", "Ray Tracing", "Game Turbo 5.0"]
   }
 ];

@@ -14,7 +14,7 @@ export default function Blogs() {
     <section className="relative min-h-screen py-24 overflow-hidden">
       <video
         className="absolute top-0 left-0 w-full h-full object-cover"
-        src="/videos/4.mp4"
+        src="videos/4.mp4"
         autoPlay
         loop
         muted
